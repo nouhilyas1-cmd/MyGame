@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Neon Overdrive: Zombie Survival</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Conteneur principal du jeu -->
+    <div id="game-container">
+        
+        <!-- Canvas où le jeu sera dessiné -->
+        <canvas id="gameCanvas"></canvas>
+
+        <!-- Interface utilisateur en direct -->
+        <div id="hud" class="hidden">
+            <div class="hud-item">SCORE: <span id="score-val">0</span></div>
+            <div class="hud-item">VAGUE: <span id="wave-val">1</span></div>
+            <div id="health-bar-container">
+                <div id="health-bar"></div>
+            </div>
+        </div>
+
+        <!-- Écran de démarrage -->
+        <div id="start-screen" class="screen">
+            <h1 class="neon-text-blue">NEON<br><span class="neon-text-pink">OVERDRIVE</span></h1>
+            <p class="subtitle">SURVIE ZOMBIE CYBERPUNK</p>
+            
+            <div class="instructions">
+                <h3>INSTRUCTIONS</h3>
+                <p><strong>PC :</strong> Bougez la souris pour viser et survivre. Le tir est automatique.</p>
+                <p><strong>Mobile :</strong> Glissez votre doigt sur l'écran pour diriger la visée.</p>
+                <p>Éliminez les anomalies zombies avant qu'elles ne saturent votre système.</p>
+            </div>
+
+            <button id="start-btn" class="neon-btn">INITIALISER LA MATRICE</button>
+        </div>
+
+        <!-- Écran de Game Over -->
+        <div id="game-over-screen" class="screen hidden">
+            <h1 class="neon-text-red">CONNEXION PERDUE</h1>
+            <p class="subtitle">SYSTÈMÈ SUBMERGÉ PAR LES INFECTÉS</p>
+            
+            <div class="stats">
+                <p>SCORE FINAL: <span id="final-score">0</span></p>
+                <p>VAGUES SURVÉCUES: <span id="final-wave">0</span></p>
+            </div>
+
+            <button id="restart-btn" class="neon-btn pink">RECONNECTER</button>
+        </div>
+    </div>
+
+    <script src="js.js"></script>
+</body>
+</html>
